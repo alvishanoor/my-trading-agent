@@ -1,0 +1,47 @@
+# AI Trading Agent — Cursor Rules
+
+## Project Purpose
+This is an AI-native trading agent for Binance Futures Testnet.
+Primary problem: Automate trading operations that manual traders do slowly.
+
+## Priority Definition
+#1 Priority: Binance order execution (fast, accurate, logged)
+#2 Priority: Signal generation (expandable)
+#3 Priority: CLI usability
+
+## Agent Architecture
+- cli.py → entry point, user commands
+- agent/core.py → orchestrates all operations  
+- agent/binance_client.py → ONLY Binance API calls
+- agent/signals.py → ONLY signal logic
+- agent/logging_config.py → ONLY logging setup
+
+## Cursor Multi-Agent Instructions
+When working in this codebase:
+1. Always check agent/binance_client.py before adding new API calls
+2. All new features must have logging
+3. All new features must have error handling
+4. Never hardcode values — use constants or .env
+5. New order types go in binance_client.py first, then core.py, then cli.py
+
+## Code Rules
+- Type hints on every function
+- Docstring on every function
+- Log every API call (request + response)
+- Catch specific exceptions, not bare except
+
+## Security
+- NEVER commit .env
+- NEVER hardcode API keys
+- Always use os.getenv()
+
+## Testing Commands
+python cli.py balance
+python cli.py analyze BTCUSDT
+python cli.py order --side BUY --type MARKET --quantity 0.001
+python cli.py order --side SELL --type LIMIT --quantity 0.001 --price 99000
+
+## AI-First Development
+This project was built using Claude (Anthropic) as primary tool.
+Cursor is the development environment.
+Every feature should be buildable in <30 minutes using AI assistance.
