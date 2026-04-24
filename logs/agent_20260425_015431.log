@@ -1,0 +1,7 @@
+2026-04-25 01:54:31,944 | INFO | agent.logging_config | Logging started: logs/agent_20260425_015431.log
+2026-04-25 01:54:31,945 | INFO | agent.logging_config | Logging started: logs/agent_20260425_015431.log
+2026-04-25 01:54:31,945 | INFO | agent.core | Initializing Trading Agent...
+2026-04-25 01:54:32,416 | INFO | agent.binance_client | Binance Testnet client initialized
+2026-04-25 01:54:32,417 | INFO | agent.core | Trading Agent ready!
+2026-04-25 01:54:32,419 | INFO | agent.core | Executing LIMIT BUY order → BTCUSDT qty:0.001 price:50000.0
+2026-04-25 01:54:32,909 | INFO | agent.binance_client | Limit order placed: {'orderId': 13072012310, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'ev5qDhjsFRZAd2Dghg9DxF', 'price': '50000.00', 'avgPrice': '0.00', 'origQty': '0.0010', 'executedQty': '0.0000', 'cumQty': '0.0000', 'cumQuote': '0.000000', 'timeInForce': 'GTC', 'type': 'LIMIT', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'LIMIT', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1777062271916}

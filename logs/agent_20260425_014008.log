@@ -1,0 +1,4 @@
+2026-04-25 01:40:08,605 | INFO | agent.logging_config | Logging started: logs/agent_20260425_014008.log
+2026-04-25 01:40:08,606 | INFO | agent.core | Initializing Trading Agent...
+2026-04-25 01:40:09,084 | INFO | agent.binance_client | Binance Testnet client initialized
+2026-04-25 01:40:09,084 | INFO | agent.core | Trading Agent ready!

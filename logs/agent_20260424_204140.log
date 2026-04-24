@@ -1,0 +1,3 @@
+2026-04-24 20:41:40,213 | INFO | agent.core | Initializing Trading Agent...
+2026-04-24 20:41:41,028 | INFO | agent.binance_client | Binance Testnet client initialized
+2026-04-24 20:41:41,029 | INFO | agent.core | Trading Agent ready!
